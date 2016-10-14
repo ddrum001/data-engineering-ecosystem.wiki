@@ -4,7 +4,6 @@ Spark is a general computation engine that uses distributed memory to perform fa
 
 # Dependencies
 AWS Instances - minimum t2.medium due to memory usage
-Hadoop 2.4 or higher
 
 # Setup Spark standalone
 Spark will be installed on the master and all the workers. The workers will be then configured by modifying the spark-env.sh on the master node.

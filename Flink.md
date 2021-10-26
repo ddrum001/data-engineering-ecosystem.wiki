@@ -1,6 +1,3 @@
-# Introduction 
-Flink is a distributed data processing tool that combines streaming and batch processing in a unified streaming framework.  Some key features of Flink ar
-
 * It is a framework for stateful stream processing.  In contrast to other stream processing tools, Flink caches state of the results locally and updates on the fly without needing to store the results in an external database. 
 
 *  Flink has event-time semantics and a flexible and performant window API.  Flink does not buffer data in its Window, rather does incremental calculations as the data is coming in, which is a more efficient approach than buffering the data.  

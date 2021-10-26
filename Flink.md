@@ -1,5 +1,5 @@
 # Introduction 
-Flink is a distributed data processing tool that combines streaming and batch processing in a unified streaming framework.  Some key features of Flink are
+Flink is a distributed data processing tool that combines streaming and batch processing in a unified streaming framework.  Some key features of Flink ar
 
 * It is a framework for stateful stream processing.  In contrast to other stream processing tools, Flink caches state of the results locally and updates on the fly without needing to store the results in an external database. 
 
